@@ -7,7 +7,9 @@ import co.edu.cesde.ga.models.Teacher;
 import java.sql.SQLOutput;
 
 public class Main {
-    public static void main (String [] args) {
+    // Se bloquean las líneas porque vamos a usar el código para las clases abstractas
+
+    /*public static void main (String [] args) {
         System.out.println("Hellow World!");
         Persons persons = new Persons();
         Persons persons2 = new Persons();
@@ -43,6 +45,24 @@ public class Main {
 
         Teacher teacher1 = new Teacher(3L, "01", "70751812", "Jhon", "Salazar", true);
         System.out.println(teacher1.toString());
-        }
+        }*/
+
+    // El siguiente código es para crear datos con las clases marcadas como abstractas.
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+
+        Persons person1 = new Student();
+        person1.setFirstName("Juan");
+
+        System.out.println(person1);
+
+        Student student1 = new Student(2L, "32", "1036657406", "Luisa", "Rodriguez", true, "2000-02-01");
+        System.out.println(student1);
+
+        Teacher teacher1 = new Teacher(3L, "01", "70751812", "Jhon", "Salazar", true);
+        System.out.println(teacher1);
     }
+    }
+
+
 
