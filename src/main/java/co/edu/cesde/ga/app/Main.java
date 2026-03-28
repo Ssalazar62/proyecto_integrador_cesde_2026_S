@@ -48,11 +48,11 @@ public class Main {
         }*/
 
     // El siguiente código es para crear datos con las clases marcadas como abstractas.
-    public static void main(String[] args) {
+     public static void main(String[] args) {
         System.out.println("Hello World!");
 
         Persons person1 = new Student();
-        person1.setFirstName("Juan");
+        person1.setFirstName("Santiago");
 
         System.out.println(person1);
 
