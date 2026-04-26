@@ -13,4 +13,11 @@ public class Teacher extends Persons {
     public String toString() {
         return "Teacher = " + super.toString();
     }
+
+    public Object getTeacherId() {
+        return null;
+    }
+
+    public void setTeacherId(Long aLong) {
+    }
 }

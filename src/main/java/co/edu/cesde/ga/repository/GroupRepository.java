@@ -1,4 +1,13 @@
 package co.edu.cesde.ga.repository;
 
-public class GroupRepository {
+import co.edu.cesde.ga.models.Group;
+import java.util.List;
+
+public interface GroupRepository {
+    Group create(Group group);
+    Group findById(Long id);
+    Group findByCode(String code);
+    List<Group> findAll();
+    void deleteById(Long id);
 }
+

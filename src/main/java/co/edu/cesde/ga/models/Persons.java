@@ -2,15 +2,19 @@ package co.edu.cesde.ga.models;
 
 public class Persons {
 
-    private Long userID;
+    private Long userId;
     private String code;
     private String documentNumber;
     private String firstName;
     private String lastName;
     private Boolean status;
 
-    public Persons(Long userID, String code, String documentNumber, String firstName, String lastName, Boolean status) {
-        this.userID = userID;
+    public Persons() {
+    }
+
+    public Persons(Long userId, String code, String documentNumber,
+                   String firstName, String lastName, Boolean status) {
+        this.userId = userId;
         this.code = code;
         this.documentNumber = documentNumber;
         this.firstName = firstName;
@@ -18,15 +22,14 @@ public class Persons {
         this.status = status;
     }
 
-    public Persons() {
+    // ✅ GETTERS Y SETTERS CORRECTOS
+
+    public Long getUserId() {
+        return userId;
     }
 
-    public Long getUserID() {
-        return userID;
-    }
-
-    public void setUserID(Long userID) {
-        this.userID = userID;
+    public void setUserId(Long userId) {
+        this.userId = userId;
     }
 
     public String getCode() {
@@ -71,10 +74,10 @@ public class Persons {
 
     @Override
     public String toString() {
-        return "Persons {" +
-                "userID=" + userID +
+        return "Persons{" +
+                "userId=" + userId +
                 ", code='" + code + '\'' +
-                ", documentNumber='" + documentNumber + '\''+
+                ", documentNumber='" + documentNumber + '\'' +
                 ", firstName='" + firstName + '\'' +
                 ", lastName='" + lastName + '\'' +
                 ", status=" + status +
